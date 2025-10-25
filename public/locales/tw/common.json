@@ -1,0 +1,69 @@
+{
+  "home": "首頁",
+  "news": "新聞",
+  "heroes": "英雄",
+  "community": "社群",
+  "about": "關於",
+  "download": "下載",
+  "login": "登入",
+  "register": "註冊",
+  "rank": "排行榜",
+  "topPlaytime": "遊戲時間前10名",
+  "topGuild": "公會前10名",
+  "topExp": "經驗值前10名",
+  "mostActivePlayers": "最活躍的玩家",
+  "strongestGuilds": "最強大的公會",
+  "highestLevelPlayers": "等級最高的玩家",
+  "totalRegistered": "總註冊數",
+  "account": "帳號",
+  "activePlayers": "活躍玩家",
+  "onlineNow": "目前在線",
+  "totalGuilds": "公會總數",
+  "monthGuild": "本月新增15個",
+  "serverPing": "伺服器延遲",
+  "pingExcellent": "優秀",
+  "alwaysUpToDate": "持續更新中",
+  "serversAsia": "伺服器位於亞洲",
+  "freeToPlay": "免費遊玩",
+  "playNow": "立即遊玩",
+  "watchTrailer": "觀看預告片",
+  "mainDesc": "Sentinel Project 是 LostSaga 的私人伺服器。Sentinel Project 的創建是為了喚醒並壯大 LostSaga 社群，伺服器位於亞洲。",
+  "sentinelProject": "SENTINEL PROJECT",
+  "featuresSection": {
+    "badge": "特色亮點",
+    "heading": "遊戲玩法與特色",
+    "description": "Sentinel Project 是一款具有開放世界元素的 RPG 遊戲，允許玩家自由探索 LostSaga 世界中的各個區域。以下是遊戲的主要特色：",
+    "features": {
+      "intenseCombat": {
+        "title": "激烈的戰鬥系統",
+        "shortDesc": "快節奏的動作遊戲",
+        "fullDesc": "體驗各種傭兵和武器帶來的刺激戰鬥。掌握連擊、特殊能力和團隊策略以主宰戰場。每個英雄都有獨特的技能和遊戲風格，提供無盡的戰鬥可能性。"
+      },
+      "customGameModes": {
+        "title": "自訂遊戲模式",
+        "shortDesc": "多種 PvP 和 PvE 模式",
+        "fullDesc": "參與各種遊戲模式，包括團隊死鬥、自由混戰、Boss 突襲和特殊活動。每種模式都提供獨特的挑戰和獎勵。在排位賽或與朋友的休閒遊戲中競爭。"
+      },
+      "guildSystem": {
+        "title": "公會系統",
+        "shortDesc": "組建強大聯盟",
+        "fullDesc": "與您的朋友創建或加入公會。參與公會戰爭、共享資源並一起攀登公會排名。通過合作和策略解鎖專屬的公會獎勵和領地。"
+      },
+      "competitiveRankings": {
+        "title": "競技排名",
+        "shortDesc": "攀登頂峰",
+        "fullDesc": "在多個類別的賽季排名中競爭。追蹤您在遊戲時間、公會實力和經驗值方面的進度。頂尖玩家將獲得專屬獎勵、稱號和社群認可。"
+      },
+      "characterProgression": {
+        "title": "角色成長",
+        "shortDesc": "升級與自訂",
+        "fullDesc": "解鎖並升級超過 100 個獨特的傭兵。使用裝備、技能和外觀自訂您的英雄。打造完美的配置並嘗試不同的遊戲風格和策略。"
+      },
+      "regularUpdates": {
+        "title": "定期更新",
+        "shortDesc": "每週新內容",
+        "fullDesc": "享受持續的內容更新，包括新傭兵、地圖、活動和平衡調整。開發團隊積極聆聽社群反饋並實施改進以增強您的遊戲體驗。"
+      }
+    }
+  }
+}

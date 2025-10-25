@@ -1,0 +1,69 @@
+{
+  "home": "Home",
+  "news": "News",
+  "heroes": "Heroes",
+  "community": "Community",
+  "about": "About",
+  "download": "Download",
+  "login": "Login",
+  "register": "Register",
+  "rank": "Rank",
+  "topPlaytime": "Top 10 Playtime",
+  "topGuild": "Top 10 Guild",
+  "topExp": "Top 10 EXP",
+  "mostActivePlayers": "Most active players",
+  "strongestGuilds": "Strongest guilds",
+  "highestLevelPlayers": "Highest level players",
+  "totalRegistered": "Total Registered",
+  "account": "Account",
+  "activePlayers": "Active Players",
+  "onlineNow": "Online now",
+  "totalGuilds": "Total Guilds",
+  "monthGuild": "+15 this month",
+  "serverPing": "Server Ping",
+  "pingExcellent": "Excellent",
+  "alwaysUpToDate": "Always up-to-date.",
+  "serversAsia": "Servers are in Asia.",
+  "freeToPlay": "Free to Play.",
+  "playNow": "Play Now",
+  "watchTrailer": "Watch Trailer",
+  "mainDesc": "Sentinel Project is LostSaga's private server. Sentinel Project was created to reminisce and wake up the LostSaga community to be even bigger, Sentinel Project's location is in Asia.",
+  "sentinelProject": "SENTINEL PROJECT",
+  "featuresSection": {
+    "badge": "Highlights",
+    "heading": "Gameplay & Features",
+    "description": "Sentinel Project is an RPG game with open-world elements that allows players to freely explore various regions in the LostSaga world. Here are the main features of the game:",
+    "features": {
+      "intenseCombat": {
+        "title": "Intense Combat System",
+        "shortDesc": "Fast-paced action gameplay",
+        "fullDesc": "Experience thrilling combat with a variety of mercenaries and weapons. Master combos, special abilities, and team strategies to dominate the battlefield. Each hero has unique skills and playstyles for endless combat possibilities."
+      },
+      "customGameModes": {
+        "title": "Custom Game Modes",
+        "shortDesc": "Multiple PvP & PvE modes",
+        "fullDesc": "Engage in various game modes including Team Deathmatch, Free For All, Boss Raid, and Special Events. Each mode offers unique challenges and rewards. Compete in ranked matches or casual games with friends."
+      },
+      "guildSystem": {
+        "title": "Guild System",
+        "shortDesc": "Form powerful alliances",
+        "fullDesc": "Create or join guilds with your friends. Participate in guild wars, share resources, and climb the guild rankings together. Unlock exclusive guild rewards and territories through cooperation and strategy."
+      },
+      "competitiveRankings": {
+        "title": "Competitive Rankings",
+        "shortDesc": "Climb to the top",
+        "fullDesc": "Compete in seasonal rankings across multiple categories. Track your progress in Playtime, Guild Power, and Experience Points. Top players receive exclusive rewards, titles, and recognition in the community."
+      },
+      "characterProgression": {
+        "title": "Character Progression",
+        "shortDesc": "Level up & customize",
+        "fullDesc": "Unlock and upgrade over 100+ unique mercenaries. Customize your heroes with equipment, skills, and cosmetics. Build your perfect loadout and experiment with different playstyles and strategies."
+      },
+      "regularUpdates": {
+        "title": "Regular Updates",
+        "shortDesc": "Fresh content weekly",
+        "fullDesc": "Enjoy continuous content updates with new mercenaries, maps, events, and balance changes. The development team actively listens to community feedback and implements improvements to enhance your gaming experience."
+      }
+    }
+  }
+}
